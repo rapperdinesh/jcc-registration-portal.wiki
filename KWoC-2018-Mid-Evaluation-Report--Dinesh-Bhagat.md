@@ -11,7 +11,7 @@ Welcome to the jcc-registration-portal wiki!
 
 ## **Project Mentor : Jayjeet Chakraborty**
 
-## PRs Merged till 20th DEC. 2018 :  **10**<br>
+## PRs Merged till 22th DEC. 2018 :  **10**<br>
 ## **Commits made : **17****
 
 Hi, I am Dinesh Bhagat , a BTECH(CSE) fresher in IIT Mandi, I got to know about KWoC from one of my seniors who participated in the previous edition. I got interested in open-source development after attending programming club sessions in our college.
