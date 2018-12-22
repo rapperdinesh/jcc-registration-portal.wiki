@@ -11,8 +11,8 @@ Welcome to the jcc-registration-portal wiki!
 
 ## **Project Mentor : Jayjeet Chakraborty**
 
-## PRs Merged till 20th DEC. 2018 :  **7**<br>
-## **Commits made : **12****
+## PRs Merged till 20th DEC. 2018 :  **10**<br>
+## **Commits made : **17****
 
 Hi, I am Dinesh Bhagat , a BTECH(CSE) fresher in IIT Mandi, I got to know about KWoC from one of my seniors who participated in the previous edition. I got interested in open-source development after attending programming club sessions in our college.
 
@@ -36,6 +36,8 @@ Thanks to my mentor Jayjeet Chakraborty for the help and support.
 
 7.  Made a facility to provide Unique-Team-ID instantly upon registration. Earlier it was sent by only message but now on can note it right after the registration.<br>Made a PR(merged)
 
+8. Added email service to the send confirmation email to registered players.<br>Made PRs(Merged)
+
 
 ## Merged PR's and links:
 [#26](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/26)<br>
@@ -45,10 +47,11 @@ Thanks to my mentor Jayjeet Chakraborty for the help and support.
 [#31](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/31)<br>
 [#32](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/32)<br>
 [#36](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/36)<br>
-
+[#42](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/42)<br>
+[#43](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/43)<br>
+[#48](https://github.com/JayjeetAtGithub/jcc-registration-portal/pull/48)
 
 ## What contributions I am looking forward into the project ?
 
-I am working on issue of automatically generating confirmation email upon registration.<br>
 I will work on issue of adding a page showing already registered teams.<br>
 I will contribute as much as I can and also will add some issues if it hits in my mind and work on them.<br>
